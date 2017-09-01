@@ -2,8 +2,9 @@
 
 # The Repository contains the following directories and subdirectories
 ## 1) build
->Contains the necessary make files to compile our c++ programs. It also contains the a jupyter notebbok and a python >program.
->**What does the Jupyter Notebook do?**
+>Contains the necessary make files to compile our c++ programs. 
+>It also contains the a jupyter notebbok and a python program.
+**What does the Jupyter Notebook do?**
 >Visualization of the created triangular mesh.
 **Inputs:** 
 >
