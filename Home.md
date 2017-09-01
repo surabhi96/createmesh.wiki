@@ -1,0 +1,38 @@
+# Welcome to the createmesh wiki!
+
+# The Repository contains the following directories and subdirectories
+## 1) build
+Contains the necessary make files to compile our c++ programs. It also contains the a jupyter notebbok and a python program.
+**What does the Jupyter Notebook do?**
+Visualization of the created triangular mesh.
+**Inputs:** 
+
+a) **Polygon vertices[x,y]** : To be entered in counter clockwise direction starting from any vertex of the polygon. The vertices are entered as a list of lists and assigned to 'polygon_vertices'.
+
+b) **Hole vertices[x,y]** : The vertices of a hole are to be entered in clockwise direction starting from any vertex of the hole. A hole is represented by its vertices entered as a list of lists. All the holes in the polygon are represented as a list of lists of lists and assigned to 'hole'.
+Eg. [ [[X11,Y11], [X12,Y12], [X13,Y13], [X14,Y14]], [[X21,Y21], [X22,Y22], [X23,Y23]], ....  ]
+where [[Xn1,Yn1], [Xn2,Yn2], .., [Xnm,Ynm]] are the 'm' vertices of the 'n'th hole. 
+
+c) **An internal point which lies inside the hole **: Enter the [x,y] coordinate of any one point within the hole. For every hole such an input is to be given and hence all such points are stored as a list of lists. 
+Eg. [[x1,y1], [x2,y2], [x3,y3],...] where [xn,yn] is coordinate of any one point within the hole 'n'; 
+n = 1, 2,... (number of holes)
+
+**Note:** Set debug = 0 if you do not want to print the output of triangulation in your terminal.  
+
+## 2) lib
+Contains the following libraries 
+a) **pybind11**
+b) **triangle** -> to create mesh of an input polygon.
+
+## 3) createmesh_files
+Contains the following files 
+a) **calltri**
+It is a C++ program which accesses the triangle library and outputs a list of vertices of the created triangle mesh.
+b) **wrap_call_triangle**
+It is a C++ wrapper which wraps the calltri C++ program so that its(calltri) functionalities can be accessed from python.
+
+## 4) CMakeLists.txt
+
+## 5) README.md
+
+
