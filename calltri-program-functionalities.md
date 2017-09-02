@@ -25,11 +25,13 @@ The relavant code snippet(in calltri.h) is as follows
 **2. input_holes:** Enter the hole vertices and an internal point within the hole.  This is a mandatory function if there is any hole within the polygon.
 
 Function argument: (std::vector< std::vector< std::vector<REAL> > > InputHoles, std::vector< std::vector<REAL> > InternalHolePoint)
+
 Return type: void 
 
 **3. basic_triangulation **
 
 Function argument: (bool DEBUG)
+
 Return Type: void
 
 This function makes a function call to another function namely triangulate(in the triangle library). The code snippet is as follows.
@@ -48,6 +50,7 @@ The first argument of triangulate is a set of character [switches](https://www.c
 **4. refined_triangulation**
 
 Function argument: (bool DEBUG)
+
 Return Type: void 
 
 This function makes a function call to another function namely triangulate(in the triangle library). The code snippet is as follows.
@@ -65,6 +68,7 @@ The first argument of triangulate is a set of character [switches](https://www.c
 **5. input_pointattributelist**
 
 Function argument: (int NumberofPointAttributes, std::vector<REAL> PointAttributeList)
+
 Return Type: void
 
 NumberofPointAttributes: Number of attributes you wish to assign to each node.
@@ -73,6 +77,7 @@ It is an array of pointattributes. Attribues are the physical quantities associa
 **6. input_pointmarkerlist**
 
 Function argument: (std::vector<int> PointMarkerList)
+
 Return Type: void
 
 It is an array of point markers. 
@@ -80,6 +85,7 @@ It is an array of point markers.
 **7. input_regionlist**
 
 Function argument: (int NumberofRegions, std::vector<REAL> RegionList )
+
 Return Type: void
 
 An array of regional attributes and area constraints.    
@@ -90,9 +96,10 @@ Four REALs per area constraint.  Note that each regional attribute is
 used only if you select the `A' switch, and each area constraint is   
 used only if you select the `a' switch. 
 
-**8. tri_areaconstraintlist **
+**8. tri_areaconstraintlist**
 
 Function argument: (std::vector<REAL> TriangleAreaList)
+
 Return Type: void
 
 An array of triangle area constraints. One constraint per triangle. 
