@@ -28,7 +28,7 @@ Function argument: (std::vector< std::vector< std::vector<REAL> > > InputHoles, 
 
 Return type: void 
 
-**3. basic_triangulation **
+**3. basic_triangulation**
 
 Function argument: (bool DEBUG)
 
@@ -88,13 +88,7 @@ Function argument: (int NumberofRegions, std::vector<REAL> RegionList )
 
 Return Type: void
 
-An array of regional attributes and area constraints.    
-The first constraint's x and y coordinates are at indices [0] and [1], 
-followed by the regional attribute at index [2], followed by the       
-maximum area at index [3], followed by the remaining area constraints. 
-Four REALs per area constraint.  Note that each regional attribute is  
-used only if you select the `A' switch, and each area constraint is   
-used only if you select the `a' switch. 
+An array of regional attributes and area constraints. The first constraint's x and y coordinates are at indices [0] and [1], followed by the regional attribute at index [2], followed by the maximum area at index [3], followed by the remaining area constraints. Four REALs per area constraint.  Note that each regional attribute is used only if you select the 'A' switch, and each area constraint is used only if you select the 'a' switch. 
 
 **8. tri_areaconstraintlist**
 
