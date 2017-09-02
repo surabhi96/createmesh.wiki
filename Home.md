@@ -4,9 +4,9 @@
 ## 1) build
 >Contains the necessary make files to compile our c++ programs. 
 It also contains the a jupyter notebook and a python program.
-### What does the Jupyter Notebook do?
+#### What does the Jupyter Notebook do?
 >Visualization of the created triangular mesh.
-*Inputs: 
+* Inputs: 
 
 1. Polygon vertices[X,Y] : To be entered in counter clockwise direction starting from any vertex of the polygon. 
 The vertices are entered as a list of lists and assigned to 'polygon_vertices'.
@@ -18,7 +18,7 @@ hole = [ [[X11,Y11], [X12,Y12], [X13,Y13], [X14,Y14]], [[X21,Y21], [X22,Y22], [X
 where ```[[Xn1,Yn1], [Xn2,Yn2], .., [Xnm,Ynm]]``` are the 'm' vertices of the 'n'th hole. 
 
 3. An internal point which lies inside the hole : Enter the [X,Y] coordinate of any one point within the hole. >For every hole such an input is to be given and hence all such points are stored as a list of lists. 
-```internal_hole_points = [[X1,Y1], [X2,Y2], [X3,Y3],..., [Xn,Yn] ]``` where [Xn,Yn] is coordinate of any one point within the hole 'n'; n = 1, 2,... (number of holes)
+```internal_hole_points = [ [X1,Y1], [X2,Y2], [X3,Y3],..., [Xn,Yn] ]``` where [Xn,Yn] is coordinate of any one point within the hole 'n'; n = 1, 2,... (number of holes)
 
 **Note:** Set debug = 0 if you do not want to print the output of triangulation in your terminal.  
 
