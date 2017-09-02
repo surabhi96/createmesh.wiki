@@ -12,7 +12,7 @@ It also contains the a jupyter notebbok and a python program.
 The vertices are entered as a list of lists and assigned to 'polygon_vertices'.
 
 2. Hole vertices[x,y] : The vertices of a hole are to be entered in clockwise direction starting from any vertex of the hole. A hole is represented by its vertices entered as a list of lists. All the holes in the polygon are represented as a list of lists of lists and assigned to 'hole'.
-* Eg.[ [ [[X11,Y11], [X12,Y12], [X13,Y13], [X14,Y14]], [[X21,Y21], [X22,Y22], [X23,Y23]], ....  ] ]
+* Eg.[[ [ [[X11,Y11], [X12,Y12], [X13,Y13], [X14,Y14]], [[X21,Y21], [X22,Y22], [X23,Y23]], ....  ] ]]
 where [ [[Xn1,Yn1], [Xn2,Yn2], .., [Xnm,Ynm]] ] are the 'm' vertices of the 'n'th hole. 
 
 3. An internal point which lies inside the hole : Enter the [x,y] coordinate of any one point within the hole. >For every hole such an input is to be given and hence all such points are stored as a list of lists. 
