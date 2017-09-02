@@ -2,6 +2,7 @@ calltri is a C++ program which accesses the triangle library and outputs a list 
 It consists of the following main functions 
 
 **1. input_polygon_vertices** 
+
 Function argument: (std::vector< std::vector<REAL> > PolygonVertices)
 
 Return type: void
