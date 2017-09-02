@@ -30,9 +30,10 @@ Contains the following libraries
 ## 3) createmesh_files
 Contains the following files 
 1. **calltri**
-It is a C++ program which accesses the triangle library and outputs a list of vertices of the created triangle mesh.
+: It is a C++ program which accesses the triangle library and outputs a list of vertices of the created trianglular mesh.
+**Note:** Currently there is a provision to define the input polygon and holes(if any) by a set of vertices(as done in the Jupyter notebook). However the triangle library allows a user to define many other properties of the input polygon. See [calltri program functionalities](https://github.com/surabhi96/createmesh/wiki/calltri-program-functionalities) for more information 
 2. **wrap_call_triangle**
-It is a C++ wrapper which wraps the calltri C++ program so that its(calltri) functionalities can be accessed from python.
+: It is a C++ wrapper which wraps the calltri C++ program so that its(calltri) functionalities can be accessed from python.
 
 ## 4) CMakeLists.txt
 
