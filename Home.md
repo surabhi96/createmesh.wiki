@@ -22,21 +22,23 @@ where ```[[Xn1,Yn1], [Xn2,Yn2], .., [Xnm,Ynm]]``` are the 'm' vertices of the 'n
 
 **Note:** Set debug = 0 if you do not want to print the output of triangulation in your terminal.  
 
-## 2) lib
+#### 2) lib
 Contains the following libraries 
 1. **pybind11**
 2. **triangle** -> to create mesh of an input polygon.
 
-## 3) createmesh_files
+#### 3) createmesh_files
 Contains the following files 
 1. **calltri**
 : It is a C++ program which accesses the triangle library and outputs a list of vertices of the created trianglular mesh.
+
 **Note:** Currently there is a provision to define the input polygon and holes(if any) by a set of vertices(as done in the Jupyter notebook). However the triangle library allows a user to define many other properties of the input polygon. See [calltri program functionalities](https://github.com/surabhi96/createmesh/wiki/calltri-program-functionalities) for more information 
+
 2. **wrap_call_triangle**
 : It is a C++ wrapper which wraps the calltri C++ program so that its(calltri) functionalities can be accessed from python.
 
-## 4) CMakeLists.txt
+#### 4) CMakeLists.txt
 
-## 5) README.md
+#### 5) README.md
 
 
