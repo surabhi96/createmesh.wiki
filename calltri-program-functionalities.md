@@ -105,6 +105,6 @@ An array of triangle area constraints. One constraint per triangle.
 
 **9. GetInstance**
 
-Return Type: struct triangulateio -> All the output parameters(defined in stuct triangulateio in triangle.h file in the triangle) of the created mesh.
+Return Type: struct triangulateio i.e All the members of the struct triangulateio(defined in triangle.h file in the triangle) instance of the created mesh.
 
 Refer to the [triangle library](https://www.cs.cmu.edu/~quake/triangle.html) for more information. You will also have to include the above mentioned optional functions in wrap_call_triangle if you wish to access them.
