@@ -76,7 +76,8 @@ Function argument: (int NumberofPointAttributes, std::vector<REAL> PointAttribut
 Return Type: void
 
 NumberofPointAttributes: Number of attributes you wish to assign to each node.
-It is an array of pointattributes. Attribues are the physical quantities associated with nodes of a mesh like mass, conductivity etc.
+
+PointAttributeList: It is an array of pointattributes. Attribues are the physical quantities associated with nodes of a mesh like mass, conductivity etc.
 
 **6. input_pointmarkerlist**
 
