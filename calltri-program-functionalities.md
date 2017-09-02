@@ -1,11 +1,12 @@
->calltri is a C++ program which accesses the triangle library and outputs a list of vertices of the created trianglular mesh.
+calltri is a C++ program which accesses the triangle library and outputs a list of vertices of the created trianglular mesh.
 It consists of the following main functions 
 
-**1. input_polygon_vertices:** Enter the polygon vertices. This is a mandatory function.
-
+**1. input_polygon_vertices** 
 Function argument: (std::vector< std::vector<REAL> > PolygonVertices)
 
 Return type: void
+
+Enter the polygon vertices. This is a mandatory function.
 
 Note: REAL could be float or double depnding on the preprocessor declaration in calltri.h file 
 The relavant code snippet(in calltri.h) is as follows
@@ -22,11 +23,13 @@ The relavant code snippet(in calltri.h) is as follows
 
 ```
 
-**2. input_holes:** Enter the hole vertices and an internal point within the hole.  This is a mandatory function if there is any hole within the polygon.
+**2. input_holes** 
 
 Function argument: (std::vector< std::vector< std::vector<REAL> > > InputHoles, std::vector< std::vector<REAL> > InternalHolePoint)
 
 Return type: void 
+
+Enter the hole vertices and an internal point within the hole.  This is a mandatory function if there is any hole within the polygon.
 
 **3. basic_triangulation**
 
